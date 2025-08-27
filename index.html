@@ -12,6 +12,7 @@
   <!-- Font Awesome (for icons) -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
 
+  <!-- Main Stylesheet -->
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -19,7 +20,7 @@
   <!-- Navigation -->
   <nav class="navbar">
     <div class="container nav-container">
-      <a href="#" class="logo">Your friendly Neighborhood <span>Detectives!</span></a>
+      <a href="#" class="logo">KuRo <span>Services</span></a>
       <ul class="nav-menu">
         <li><a href="#home">Home</a></li>
         <li><a href="#about">About</a></li>
@@ -42,10 +43,10 @@
       <p>Your friendly neighborhood detective — here to help with discretion, integrity, and a personal touch.</p>
       <div class="cta-buttons">
         <a href="#contact" class="btn-primary">Get a Free Consultation</a>
-      <a href="#services" class="btn-secondary">Meet Your Investigator</a>
+        <a href="#services" class="btn-secondary">Meet Your Investigator</a>
+      </div>
     </div>
-  </div>
-</section>
+  </section>
 
   <!-- About Section -->
   <section id="about" class="about">
@@ -120,7 +121,7 @@
       <h2>Client Feedback</h2>
       <div class="testimonial-grid">
         <div class="testimonial">
-          <p class="quote">"Apex handled my case with professionalism and empathy. They delivered results when no one else could."</p>
+          <p class="quote">"KuRo handled my case with professionalism and empathy. They delivered results when no one else could."</p>
           <p class="client">— Sarah T., Family Investigation</p>
         </div>
         <div class="testimonial">
@@ -195,6 +196,16 @@
       hamburger.classList.remove("active");
       navMenu.classList.remove("active");
     }));
+
+    // Smooth scrolling for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+          behavior: 'smooth'
+        });
+      });
+    });
   </script>
 </body>
 </html>
